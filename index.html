@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080f25">
+  <meta name="description" content="Маленькая вселенная, посвящённая Юле.">
+  <title>Самая яркая среди звёзд ✦</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="На главную">
+      <span class="brand-star">✦</span>
+      <span>маленькая вселенная Юли</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#about">О Юле</a>
+      <a href="#constellation">Созвездие</a>
+      <a href="#essence">Ассоциации</a>
+      <a href="#memories">Воспоминания</a>
+      <a href="#letter">Письмо</a>
+    </nav>
+  </header>
+
+  <main>
+      <section class="hero section" id="home">
+          <div class="hero-starfield" id="heroStarfield" aria-hidden="true"></div>
+          <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+          <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+          <div class="hero-content">
+              <p class="eyebrow"><span class="eyebrow-line"></span> особенная история начинается здесь</p>
+              <div class="hero-star" aria-hidden="true"><span>✦</span></div>
+              <h1>Самая яркая<br><em>среди звёзд</em></h1>
+              <p class="hero-subtitle">Среди бесконечного множества звёзд есть одна, которую невозможно не заметить. Сегодня эта маленькая вселенная посвящена тебе, моя Лапуля.</p>
+              <a class="primary-button" href="#about">Открыть свою историю <span>↘</span></a>
+              <p class="hero-date">04 · 01 · 2010 <span>—</span> день появления нашей звёздочки</p>
+          </div>
+          <div class="scroll-hint"><span></span> листай дальше</div>
+      </section>
+
+      <section class="section intro-section" id="about">
+          <div class="section-heading">
+              <p class="eyebrow">01 / знакомство</p>
+              <h2>А вот и <em>ты</em></h2>
+              <p class="section-lead">Немного фактов о человеке, которому посвящена вся эта история.</p>
+          </div>
+          <div class="profile-layout">
+              <div class="profile-photo photo-placeholder" id="profilePhoto">
+                  <span class="photo-placeholder-icon">✧</span>
+                  <span>Здесь будет фотография Юли</span>
+                  <small>Добавь её в папку images</small>
+              </div>
+              <div class="profile-info">
+                  <div class="name-row"><span class="mini-star">✦</span><h3>Юля</h3><span class="nickname">она же Красотуля</span></div>
+                  <p class="profile-description">Весёлая, добрая, творческая и надёжная. Та, кто умеет дорожить близкими, не боится говорить о своих чувствах и всегда старается выглядеть на все сто.</p>
+                  <div class="fact-grid">
+                      <article class="fact-card"><span>♑</span><small>знак зодиака</small><strong>Козерог</strong></article>
+                      <article class="fact-card"><span>ENFP</span><small>тип личности</small><strong>Энтузиаст</strong></article>
+                      <article class="fact-card"><span>04.01</span><small>день рождения</small><strong>Зимняя звёздочка</strong></article>
+                      <article class="fact-card"><span>♡</span><small>главная суперсила</small><strong>Быть собой</strong></article>
+                  </div>
+                  <p class="tiny-note"></p>
+              </div>
+          </div>
+      </section>
+
+
+      <section class="section constellation-section" id="constellation">
+
+          <div class="section-heading">
+              <p class="eyebrow">02 / характер в звёздах</p>
+              <h2>Её <em>созвездие</em></h2>
+              <p class="section-lead">Нажми на звёзды — каждая хранит одну из черт Юли.</p>
+          </div>
+
+          <div class="constellation-wrap">
+
+              <div class="star-scene" id="starScene">
+                  <div class="background-stars"></div>
+
+                  <div class="star-map" id="starMap">
+                      <div class="star-map-focus"></div>
+
+                      <div class="constellation" id="constellationShape">
+                          <svg class="constellation-lines" viewBox="0 0 600 360" preserveAspectRatio="none" aria-hidden="true">
+                              <path d="M40 105 L75 114 L184 116 L280 122 L526 74 L560 25" />
+                              <path d="M40 105 L163 237 L355 335 L386 286 L526 74" />
+                          </svg>
+
+                          <button class="constellation-star star-a active" data-trait="kindness" aria-label="Доброта">✦</button>
+                          <button class="constellation-star star-b" data-trait="joy" aria-label="Веселье">✦</button>
+                          <button class="constellation-star star-c" data-trait="reliability" aria-label="Надёжность">✦</button>
+                          <button class="constellation-star star-d" data-trait="creativity" aria-label="Творчество">✦</button>
+                          <button class="constellation-star star-e" data-trait="beauty" aria-label="Красота">✦</button>
+                          <button class="constellation-star star-f" data-trait="honesty" aria-label="Искренность">✦</button>
+
+                          <span class="constellation-star star-g decorative-star" aria-hidden="true">✦</span>
+                          <span class="constellation-star star-h decorative-star" aria-hidden="true">✦</span>
+                          <span class="constellation-star star-i decorative-star" aria-hidden="true">✦</span>
+
+                          <div class="constellation-caption">ЮЛЯ · 04.01</div>
+                      </div>
+                  </div>
+              </div>
+
+              <article class="trait-card" id="traitCard">
+                  <span class="trait-kicker">одна из её звёзд</span>
+                  <div class="trait-icon" id="traitIcon">♡</div>
+                  <h3 id="traitTitle">Доброта</h3>
+                  <p id="traitText">Умение замечать близких, заботиться о них и делать мир вокруг немного теплее.</p>
+                  <span class="trait-counter" id="traitCounter">01 / 06</span>
+              </article>
+
+          </div>
+      </section>
+
+
+      <section class="section essence-section" id="essence">
+          <div class="section-heading">
+              <p class="eyebrow">03 / маленькие символы</p>
+              <h2>То, что напоминает <em>о тебе</em></h2>
+              <p class="section-lead">Иногда человека можно описать не только словами, а песней, оттеноком, цветоком или целым настроением.</p>
+          </div>
+          <div class="essence-grid" id="essenceGrid"></div>
+      </section>
+
+      <section class="section winter-section" id="winter">
+          <div class="winter-scene" aria-hidden="true">
+              <div class="moon"></div>
+              <div class="winter-hill hill-back"></div>
+              <div class="winter-hill hill-front"></div>
+              <div class="lamp lamp-one"><i></i></div>
+              <div class="lamp lamp-two"><i></i></div>
+              <div class="snow-layer" id="snowLayer"></div>
+          </div>
+          <div class="winter-content">
+              <p class="eyebrow">04 / её настроение</p>
+              <h2>Как красивая <em>зимняя ночь</em></h2>
+              <p>Когда сугробы блестят в свете фонарей, ветер стихает, а снежинки медленно опускаются на землю. Вокруг красиво и удивительно уютно.</p>
+              <span class="winter-caption">именно такой ты иногда нам представляешься</span>
+          </div>
+      </section>
+
+      <section class="section memories-section" id="memories">
+          <div class="section-heading">
+              <p class="eyebrow">05 / моменты, которые хочется сохранить</p>
+              <h2>Наши <em>воспоминания</em></h2>
+              <p class="section-lead">Маленькая коллекция моментов, которые стали частью одной весёлой истории.</p>
+          </div>
+          <div class="memory-grid" id="memoryGrid"></div>
+          <p class="gallery-hint">Нажми на фотографию, чтобы рассмотреть её поближе.</p>
+      </section>
+
+      <section class="section trio-section" id="trio">
+          <div class="section-heading">
+              <p class="eyebrow">06 / наша маленькая команда</p>
+              <h2>Три звезды — <em>одно созвездие</em></h2>
+              <p class="section-lead">Более Пяти лет знакомства, долгая дружба втроём и ещё много историй впереди.</p>
+          </div>
+          <div class="trio-anime-image">
+              <img src="images/trio-anime.jpg"
+                   alt="Три персонажа, символизирующие нашу дружбу">
+          </div>
+          <div class="trio-card">
+              <div class="trio-stars" aria-hidden="true"><span>✦</span><span>✦</span><span>✦</span></div>
+              <div class="trio-names"><span>Ника</span><b>·</b><span>Юля</span><b>·</b><span>Милка</span></div>
+              <p>У каждой свой свет, свой характер и своя орбита. Но вместе мы создаём что-то особенное.</p>
+              
+          </div>
+      </section>
+
+      <section class="section letter-section" id="letter">
+          <div class="letter-decoration" aria-hidden="true">✧</div>
+          <div class="section-heading">
+              <p class="eyebrow">07 / самое важное</p>
+              <h2>Несколько слов <em>для тебя</em></h2>
+              <p class="section-lead">Здесь будет ваше настоящее поздравление — написанное от сердца.</p>
+          </div>
+          <button class="envelope" id="openLetter" aria-expanded="false">
+              <span class="envelope-flap"></span>
+              <span class="envelope-heart">♡</span>
+              <span class="envelope-label">Открыть письмо</span>
+          </button>
+          <article class="letter-paper" id="letterPaper" hidden>
+              <p class="letter-greeting">Дорогая Юля,</p>
+              <p id="letterText">Здесь появится ваше поздравление. Когда будешь готова, замени этот текст в файле data.js на свои слова.</p>
+              <p class="letter-signature">С любовью,<br>ты и Милка <span>♡</span></p>
+          </article>
+      </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-star">✦</div>
+    <p>Для одной маленькой, но очень яркой звёздочки.</p>
+    <span>с любовью, от двух звёзд рядом · ты и Милка</span>
+  </footer>
+
+  <div class="modal" id="photoModal" aria-hidden="true">
+    <button class="modal-close" id="modalClose" aria-label="Закрыть">×</button>
+    <button class="modal-prev" id="modalPrev" aria-label="Предыдущее фото">‹</button>
+    <figure><img id="modalImage" src="" alt=""><figcaption id="modalCaption"></figcaption></figure>
+    <button class="modal-next" id="modalNext" aria-label="Следующее фото">›</button>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
